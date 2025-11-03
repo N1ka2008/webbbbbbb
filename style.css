@@ -15,3 +15,8 @@ footer{
 
     padding-right: 40px;
 }
+a{
+    background-color: lightpink;
+    text-decoration: none;
+    font-weight: bold;
+}

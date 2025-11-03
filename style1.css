@@ -1,0 +1,18 @@
+body {
+    position: relative;
+    margin: 100px;
+    padding: 20px;
+    border: 10px solid #007bff;
+    border-radius: 60px;
+    background-color: #f8f9fa;
+}
+nav#navbar-spy {
+    background-color: lightseagreen;
+    border-radius: 10px;
+}
+
+a{
+    background-color: lightcyan;
+    text-decoration: none;
+    font-weight: bold;
+}
