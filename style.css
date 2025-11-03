@@ -1,6 +1,6 @@
 .text-start{
     display: flex;
-    padding-left: 20px;
+    padding-left:300px;
 }
 
 img{
@@ -10,4 +10,8 @@ img{
 .carousel-inner{
     display: flex;
     justify-content: center;
+}
+footer{
+
+    padding-right: 40px;
 }
