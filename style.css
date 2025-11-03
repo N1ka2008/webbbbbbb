@@ -1,0 +1,13 @@
+.text-start{
+    display: flex;
+    padding-left: 20px;
+}
+
+img{
+    height:600px;
+
+}
+.carousel-inner{
+    display: flex;
+    justify-content: center;
+}
