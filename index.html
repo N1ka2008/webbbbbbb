@@ -13,26 +13,40 @@
 <header class="mb-4 text-center">
     <h1 class="display-4 fw-bold">Obchod pro zvirata</h1>
     <p class="text">
-        krmivo, hračky a péče na jednom místě!
+        krmivo, hracky a pece na jednom miste!
     </p>
 </header>
 
-<section class="mb-5">
-    <h2 class="fw-semibold">O nás</h2>
-    <p>
-        Viejte v obchode, kde se <strong>starame o zvirata s laskou</strong>.
-        Nabizime vyber produktu pro psy a kocky.
-    </p>
-</section>
-    <section class="mb-5">
-        <h2 class="fw-semibold">Nabizime</h2>
-
-        <ul class="fs-5">
-            <li>Kvalitni krmivo pro vsechny druhy zvirat</li>
-            <li>Hracky a vycvikove pomucky</li>
-            <li>Pelisky, klece a akvaria</li>
-        </ul>
-    </section>
+    <div class="accordion mb-5" id="petAccordion">
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingAbout">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAbout" aria-expanded="true" aria-controls="collapseAbout">
+                    O nas
+                </button>
+            </h2>
+            <div id="collapseAbout" class="accordion-collapse collapse show" aria-labelledby="headingAbout" data-bs-parent="#petAccordion">
+                <div class="accordion-body">
+                    Vítejte v obchode, kde se <strong>starame o zvirata s laskou</strong>. Nabizime produkty pro psy, kocky a dalsi mazlicky.
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="headingProducts">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseProducts" aria-expanded="false" aria-controls="collapseProducts">
+                    Nabidka produktu
+                </button>
+            </h2>
+            <div id="collapseProducts" class="accordion-collapse collapse" aria-labelledby="headingProducts" data-bs-parent="#petAccordion">
+                <div class="accordion-body">
+                    <ul>
+                        <li>Kvalitni krmivo pro vsechny druhy zvirat</li>
+                        <li>Hracky a vycvikové pomucky</li>
+                        <li>Pelisky, klece a akvaria</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
 <footer class="text-center mt-5 pt-4 border-top">
     <p class="mb-1"> Najdete nas: Ulice 12, Praha</p>
     <small class="text-muted">&copy; 2025 Obchod pro zvirata</small>
